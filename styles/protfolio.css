@@ -22,12 +22,33 @@
     padding: 18px 35px;
     font-size: 20px;
     font-weight: bold;
+    cursor: pointer;
+}
+
+
+.about-text h2{
+    font-size: 35px;
+    font-weight: bold;
+
+
+}
+
+.about-text p{
+    font-size: 18px;
+    font-weight: reguler;
+    line-height: 30px;
+    margin-top: 30px;
+
+
 }
 
 /* main style */
 header{
     background-color: #FFF8F3;
     padding-top: 50px;
+    background: url(../images/developer.png), url(../images/header_bg.png),#FFF8F3;
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
    
 }
 nav{
@@ -48,3 +69,75 @@ nav{
     align-items: center;
 
 }
+
+#hero{
+    display: flex;
+    /* border: 1px solid red; */
+    margin: 47px 38px 0px 245px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.benner-text h2{
+    color: #474747;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.benner-text h1{
+    color: #181818;
+    font-size: 85px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-bottom: 20px;
+}
+.benner-text p{
+    color: #757575;
+    font-size: 18px;
+    margin-bottom: 5px;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+.benner-text{
+    width: 585px;}
+
+.bennar-image img{
+    width: 584;
+    height: 676px;
+    vertical-align: middle;
+
+    }
+    #about{
+        padding-top: 130px;
+        justify-content:center;
+
+    }
+
+    .main-about{
+        background-color: #FFF8F3;
+        width: 70%;
+        max-width: 1600px;
+        text-align: center;
+        padding: 131px 157px;
+        margin: 0 auto;
+    }
+    .info-card{
+       display: flex;
+       margin-top: 30px;
+       justify-content: space-around;
+
+    }
+
+    .info-card .info h4{
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: 300;
+
+    }
+     .info-card .info p{
+        font-size: 20px;
+        line-height: 30px;
+        font-weight: bold;
+        margin-top: 5px;
+
+    }
